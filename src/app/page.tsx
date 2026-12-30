@@ -1,0 +1,3 @@
+export default function Home() {
+  return <main className="min-h-screen bg-emerald-950 px-6 py-20 text-white"><div className="mx-auto max-w-3xl"><p className="text-sm font-semibold uppercase tracking-widest text-emerald-300">Alumnx AI FDE Talent Hunt</p><h1 className="mt-5 text-4xl font-bold sm:text-5xl">Alumnx Assistant</h1><p className="mt-5 max-w-xl text-lg text-emerald-100">Your assistant for programs, career opportunities and conversations.</p><div className="mt-10 rounded-xl border border-emerald-700 bg-emerald-900 p-6"><h2 className="font-semibold">Project setup is running</h2><p className="mt-2 text-emerald-100">Chat, job recommendations and analytics will be added in the next steps.</p></div></div></main>;
+}
